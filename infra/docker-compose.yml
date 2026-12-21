@@ -64,7 +64,7 @@ services:
     restart: unless-stopped
 
   keycloak:
-    image: quay.io/keycloak/keycloak:26.8.2@sha256:7e66a96e4739239070aeaf72e4c5decf0f7f682cfc725b9f7ea2b336eaba38b3
+    image: quay.io/keycloak/keycloak:26.8.3@sha256:d4b6ba7b426d96b94d4b47d631d6eaa435c86a4857785491522aec92c51bc222
     # Production mode (slice 4.2): start-dev relaxes security defaults and is not meant to hold real accounts. HTTP stays on because the
     # browser reaches Keycloak on localhost only (published on 127.0.0.1); put TLS in front before exposing it (docs/install.md).
     command: ["start", "--import-realm", "--http-enabled=true", "--health-enabled=true"]
